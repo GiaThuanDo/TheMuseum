@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "recipientName": "Mathilde Bescond",
+    "occasion": "International Girlfriend Day",
+    "admissionLabel": "Admission: One Heart",
+    "openingCurator": "Curated with love, for an audience of one."
+  },
+
+  "beginning": {
+    "eyebrow": "Gallery I — The Beginning",
+    "title": "Where It Started",
+    "date": "Replace with the date you met",
+    "image": "images/beginning.jpg",
+    "paragraph": "Replace this paragraph with the story of how you met — the ordinary afternoon that turned out to be the first page of something extraordinary. Keep it short, like the opening line of a beautiful book."
+  },
+
+  "wallPhotos": [
+    {
+      "id": "w1",
+      "image": "images/wall-1.jpg",
+      "title": "Replace with a title",
+      "memory": "Replace with a short memory attached to this photo."
+    },
+    {
+      "id": "w2",
+      "image": "images/wall-2.jpg",
+      "title": "Replace with a title",
+      "memory": "Replace with a short memory attached to this photo."
+    },
+    {
+      "id": "w3",
+      "image": "images/wall-3.jpg",
+      "title": "Replace with a title",
+      "memory": "Replace with a short memory attached to this photo."
+    },
+    {
+      "id": "w4",
+      "image": "images/wall-4.jpg",
+      "title": "Replace with a title",
+      "memory": "Replace with a short memory attached to this photo."
+    },
+    {
+      "id": "w5",
+      "image": "images/wall-5.jpg",
+      "title": "Replace with a title",
+      "memory": "Replace with a short memory attached to this photo."
+    },
+    {
+      "id": "w6",
+      "image": "images/wall-6.jpg",
+      "title": "Replace with a title",
+      "memory": "Replace with a short memory attached to this photo."
+    }
+  ],
+
+  "adventures": [
+    {
+      "id": "a1",
+      "place": "Replace with place name",
+      "date": "Replace with date",
+      "image": "images/adventure-1.jpg",
+      "ticketLabel": "BOARDING PASS",
+      "note": "Replace with a short note about this trip."
+    },
+    {
+      "id": "a2",
+      "place": "Replace with place name",
+      "date": "Replace with date",
+      "image": "images/adventure-2.jpg",
+      "ticketLabel": "ADMIT ONE",
+      "note": "Replace with a short note about this trip."
+    },
+    {
+      "id": "a3",
+      "place": "Replace with place name",
+      "date": "Replace with date",
+      "image": "images/adventure-3.jpg",
+      "ticketLabel": "ROAD TRIP",
+      "note": "Replace with a short note about this trip."
+    },
+    {
+      "id": "a4",
+      "place": "Replace with place name",
+      "date": "Replace with date",
+      "image": "images/adventure-4.jpg",
+      "ticketLabel": "TICKET STUB",
+      "note": "Replace with a short note about this trip."
+    }
+  ],
+
+  "littleThings": [
+    {
+      "id": "l1",
+      "image": "images/little-1.jpg",
+      "title": "Our coffee order",
+      "note": "Replace with a tiny, ordinary, wonderful memory."
+    },
+    {
+      "id": "l2",
+      "image": "images/little-2.jpg",
+      "title": "That one meal",
+      "note": "Replace with a tiny, ordinary, wonderful memory."
+    },
+    {
+      "id": "l3",
+      "image": "images/little-3.jpg",
+      "title": "The joke only we get",
+      "note": "Replace with a tiny, ordinary, wonderful memory."
+    },
+    {
+      "id": "l4",
+      "image": "images/little-4.jpg",
+      "title": "A Tuesday, for no reason",
+      "note": "Replace with a tiny, ordinary, wonderful memory."
+    }
+  ],
+
+  "versionsOfYou": [
+    {
+      "id": "v1",
+      "title": "The Happy You",
+      "image": "images/version-1.jpg",
+      "paragraph": "Replace with a heartfelt paragraph about her happiest version."
+    },
+    {
+      "id": "v2",
+      "title": "The Sleepy You",
+      "image": "images/version-2.jpg",
+      "paragraph": "Replace with a heartfelt paragraph about her sleepy mornings."
+    },
+    {
+      "id": "v3",
+      "title": "The Excited You",
+      "image": "images/version-3.jpg",
+      "paragraph": "Replace with a heartfelt paragraph about her excitement over little things."
+    },
+    {
+      "id": "v4",
+      "title": "The Determined You",
+      "image": "images/version-4.jpg",
+      "paragraph": "Replace with a heartfelt paragraph about her drive and focus."
+    },
+    {
+      "id": "v5",
+      "title": "The Beautiful You",
+      "image": "images/version-5.jpg",
+      "paragraph": "Replace with a heartfelt paragraph — the plain, unphotographed kind of beautiful."
+    }
+  ],
+
+  "letters": [
+    {
+      "id": "e1",
+      "title": "The one I never sent",
+      "date": "Replace with a date",
+      "body": "Replace with the letter's content. Write as if you're speaking directly to her. Line breaks are preserved, so feel free to write it as several short paragraphs."
+    },
+    {
+      "id": "e2",
+      "title": "For a bad day",
+      "date": "Replace with a date",
+      "body": "Replace with the letter's content."
+    },
+    {
+      "id": "e3",
+      "title": "Things I'm too shy to say out loud",
+      "date": "Replace with a date",
+      "body": "Replace with the letter's content."
+    }
+  ],
+
+  "futureWing": [
+    {
+      "id": "f1",
+      "title": "Paris",
+      "status": "Reserved for our future"
+    },
+    {
+      "id": "f2",
+      "title": "Japan",
+      "status": "Coming soon"
+    },
+    {
+      "id": "f3",
+      "title": "Our First Home",
+      "status": "Reserved for our future"
+    },
+    {
+      "id": "f4",
+      "title": "Growing Old Together",
+      "status": "Coming soon"
+    }
+  ],
+
+  "finalRoom": {
+    "image": "images/final.jpg",
+    "closingLine": "Every museum eventually closes. I hope our story never does.",
+    "mainMessage": "Happy International Girlfriend Day and Anniversary",
+    "volumeLabel": "Our Story — Volume I — To Be Continued..."
+  },
+
+  "easterEggs": {
+    "flowerNote": "Replace with a secret note revealed when the flower is clicked.",
+    "heartsUnlockTitle": "A Hidden Room",
+    "heartsUnlockMessage": "Replace with a secret message revealed after finding all five hidden hearts.",
+    "doubleClickMessage": "Replace with a secret message revealed on double-click."
+  }
+}
